@@ -2,9 +2,10 @@
 
 **A 90-day executive & personal productivity system — digital guide and printable workbook.**
 
-Stop mistaking being busy for making real progress. Traditional planners treat every hour the same and let your best mental energy get eaten by notifications, meetings and daily noise. This workbook is the opposite: a calm, minimalist operating system for one quarter of focused work.
+> 💸 **$22, currently on sale** — https://payhip.com/b/iwvl2
+> 📄 Instant PDF download (395 KB). Plan your quarter in about 30 minutes.
 
-> **Get the workbook:** https://payhip.com/b/iwvl2 — $22, instant PDF download.
+Stop mistaking being busy for making real progress. Traditional planners treat every hour the same and let your best mental energy get eaten by notifications, meetings and daily noise. This workbook is the opposite: a calm, minimalist operating system for one quarter of focused work.
 
 This repository is the public product page. The workbook itself is the paid PDF sold on Payhip.
 
@@ -22,6 +23,11 @@ Plan your quarter in about 30 minutes, protect 90 minutes of deep focus every mo
 ## Who it is for
 
 Ambitious professionals, founders, freelancers and creators who are tired of chaotic task lists and burnout, and who want a quieter, more deliberate way to execute.
+
+## Works well with
+
+- [The Everyday Reset Kit](https://payhip.com/b/Uf6i4) — the personal-life side: budget, bills, meals, weekly reset.
+- [PlainInvoice](https://plaininvoice-tp1plm-preview.freebuff.site/) — free invoicing for the admin you would rather not think about.
 
 ## Format
 
