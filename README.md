@@ -1,47 +1,50 @@
 # The Architecture of Effectiveness
 
-**A 90-day executive & personal productivity system — digital guide and printable workbook.**
+<p align="center">
+  <a href="https://payhip.com/b/iwvl2"><img src="https://img.shields.io/badge/Get%20the%20system-%2422%20on%20sale-f59e0b?style=for-the-badge" alt="Get the 90-day system for $22"></a>
+  <a href="https://jakubsurowiec312-commits.github.io/"><img src="https://img.shields.io/badge/All%20products-one%20page-0f172a?style=for-the-badge" alt="All products on one page"></a>
+</p>
 
-> 💸 **$22, currently on sale** — https://payhip.com/b/iwvl2
-> 📄 Instant PDF download (395 KB). Plan your quarter in about 30 minutes.
+**A 90-day executive & personal productivity system — PDF guide plus printable workbook.**
 
-Stop mistaking being busy for making real progress. Traditional planners treat every hour the same and let your best mental energy get eaten by notifications, meetings and daily noise. This workbook is the opposite: a calm, minimalist operating system for one quarter of focused work.
+Stop mistaking being busy for making real progress. If your calendar is full but your biggest goals haven't moved in months, this is why: traditional planners treat every hour of your day the same, so your best mental energy gets eaten by notifications, meetings and daily noise.
 
-This repository is the public product page. The workbook itself is the paid PDF sold on Payhip.
+This repository is the public product page. The guide and workbook are the paid PDFs sold on Payhip.
 
-## What is inside
+## Inside the system
 
-- **Energy audit** — find the hours where your thinking is actually worth something.
-- **90-day milestone blueprint** — turn one quarter into three or four outcomes you can name.
-- **Deep work protocol** — how to protect a daily block of uninterrupted focus.
-- **Weekly navigation sheets** — print or fill in digitally, week after week.
+- **Energy Audit** — find the hours where your thinking is actually worth something.
+- **90-Day Milestone Blueprint** — turn one quarter into three or four outcomes you can name.
+- **Deep Work Protocol** — how to protect a daily block of uninterrupted focus.
+- **Weekly Navigation Sheets** — print them or fill them in digitally, week after week.
 
-## The promise
+## What it changes
 
-Plan your quarter in about 30 minutes, protect 90 minutes of deep focus every morning, and finish every week with clarity instead of a longer to-do list.
+Plan your quarter in about 30 minutes, protect 90 minutes of deep focus every morning, and finish every week with clarity instead of overwhelm.
 
 ## Who it is for
 
-Ambitious professionals, founders, freelancers and creators who are tired of chaotic task lists and burnout, and who want a quieter, more deliberate way to execute.
-
-## Works well with
-
-- [The Everyday Reset Kit](https://payhip.com/b/Uf6i4) — the personal-life side: budget, bills, meals, weekly reset.
-- [PlainInvoice](https://plaininvoice-tp1plm-preview.freebuff.site/) — free invoicing for the admin you would rather not think about.
+Ambitious professionals, founders, freelancers and creators who are tired of chaotic to-do lists and burnout.
 
 ## Format
 
-- Digital PDF guide plus printable workbook (395 KB), instant download.
-- Designed to be printed or filled in on a tablet.
+- Digital PDF guide + printable workbook (395 KB), instant download.
+- Print it or fill it in on a tablet.
 - No physical product is shipped.
 
-## A note on honesty
+## Honest note
 
-This is a planning and reflection tool. It does not guarantee any specific business result, income or productivity outcome — the work is still yours.
+This is a planning and reflection tool. It does not guarantee any specific result, income or productivity outcome — the work is still yours.
+
+## Related
+
+- Free: [PlainInvoice](https://plaininvoice-tp1plm-preview.freebuff.site/), a no-signup PDF invoice generator.
+- [$9.99 Everyday Reset Kit](https://payhip.com/b/Uf6i4) — printable worksheets for money, time and daily life.
+- [$35 Quick-Start Swipe File bundle](https://payhip.com/b/Lh8E5) — 15 message templates plus 40 AI prompts.
 
 ## Licence
 
-The PDF is for personal use by the buyer. Do not resell or redistribute it. The text of this repository may be reused with a link back to the product page.
+The PDFs are for personal use by the buyer. Do not resell or redistribute them. The text of this repository may be reused with a link back to the product page.
 
 ## Questions
 
@@ -49,4 +52,4 @@ https://payhip.com/HelooYiv/contact
 
 ---
 
-Made by [@jakubsurowiec312-commits](https://github.com/jakubsurowiec312-commits) · [Full store](https://payhip.com/HelooYiv)
+Made by [@jakubsurowiec312-commits](https://github.com/jakubsurowiec312-commits) · [Full store](https://payhip.com/HelooYiv) · [All products](https://jakubsurowiec312-commits.github.io/)
